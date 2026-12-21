@@ -89,7 +89,7 @@ services:
   # Mémoire disponible, swap, disque et processeur de la machine (lus dans /proc et /sys de l'hôte, en lecture seule).
   node-exporter:
     <<: *commun
-    image: prom/node-exporter:v1.12.1
+    image: prom/node-exporter:v1.13.1
     command: ["--path.rootfs=/host"]
     pid: host
     volumes:
